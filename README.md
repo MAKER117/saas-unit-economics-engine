@@ -1,5 +1,7 @@
 # saas-unit-economics-engine
 
+[![CI](https://github.com/MAKER117/saas-unit-economics-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/MAKER117/saas-unit-economics-engine/actions/workflows/ci.yml) ![License: MIT](https://img.shields.io/badge/License-MIT-0F6E56.svg)
+
 Quantitative **B2B SaaS Financial Modeling & Cash-Gate Simulation Engine** built in Python (zero external dependencies) to evaluate pricing, churn, upsell transitions, and breakeven thresholds.
 
 ![Financial Model & Sensitivity Matrix](docs/assets/dashboard_preview.svg)
