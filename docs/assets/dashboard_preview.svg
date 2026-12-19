@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="SaaS Unit Economics Engine — Financial Model">
+  <rect x="0" y="0" width="960" height="540" rx="16" fill="#F7F6F2" stroke="#E1DDD3" stroke-width="1"/>
+  <rect x="0" y="0" width="960" height="72" rx="16" fill="#111618"/>
+  <rect x="0" y="48" width="960" height="24" fill="#111618"/>
+  <rect x="28" y="21" width="30" height="30" rx="7" fill="#0F6E56"/>
+  <text x="43" y="42" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">B</text>
+  <text x="72" y="34" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">SaaS Unit Economics Engine — Financial Model</text>
+  <text x="72" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#B0B9BC">Setup &amp; Recurring Margins · LTV/CAC · 24-Month Cash-Gate · 2D Churn × ARPU Sensitivity</text>
+  <text x="932" y="41" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4CC3A1">VERIFIED OUTPUT · CI READY</text>
+  
+  <g>
+    <rect x="28" y="92" width="214" height="92" rx="10" fill="#FFFFFF" stroke="#E1DDD3" stroke-width="1"/>
+    <rect x="28" y="92" width="5" height="92" rx="2.5" fill="#0F6E56"/>
+    <text x="46" y="117" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4E5960">SETUP MARGIN</text>
+    <text x="46" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#141A1D">$405</text>
+    <text x="46" y="168" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F6E56" font-weight="600">90% gross margin</text>
+  </g>
+  <g>
+    <rect x="258" y="92" width="214" height="92" rx="10" fill="#FFFFFF" stroke="#E1DDD3" stroke-width="1"/>
+    <rect x="258" y="92" width="5" height="92" rx="2.5" fill="#0F6E56"/>
+    <text x="276" y="117" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4E5960">RECURRING MARGIN</text>
+    <text x="276" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#141A1D">$92.50</text>
+    <text x="276" y="168" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#0F6E56" font-weight="600">92.5% / mo</text>
+  </g>
+  <g>
+    <rect x="488" y="92" width="214" height="92" rx="10" fill="#FFFFFF" stroke="#E1DDD3" stroke-width="1"/>
+    <rect x="488" y="92" width="5" height="92" rx="2.5" fill="#1E2761"/>
+    <text x="506" y="117" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4E5960">LTV (18M) · RATIO</text>
+    <text x="506" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#141A1D">$2,070</text>
+    <text x="506" y="168" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#1E2761" font-weight="600">46.0x LTV / CAC</text>
+  </g>
+  <g>
+    <rect x="718" y="92" width="214" height="92" rx="10" fill="#FFFFFF" stroke="#E1DDD3" stroke-width="1"/>
+    <rect x="718" y="92" width="5" height="92" rx="2.5" fill="#C27803"/>
+    <text x="736" y="117" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#4E5960">TARGET USD 750/MO</text>
+    <text x="736" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#141A1D">9 clients</text>
+    <text x="736" y="168" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#C27803" font-weight="600">Breakeven: 1 client</text>
+  </g>
+  <rect x="28" y="202" width="444" height="292" rx="12" fill="#FFFFFF" stroke="#E1DDD3"/>
+  <text x="48" y="228" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#141A1D">24-Month MRR Compounding (2 new/mo · 4% churn)</text>
+  <line x1="62" y1="438" x2="454" y2="438" stroke="#E1DDD3" stroke-width="1"/>
+  <text x="56" y="270" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#4E5960">$4,247</text>
+  <text x="56" y="438" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#4E5960">$0</text>
+  <rect x="64.0" y="430" width="12.3" height="8" rx="2" fill="#1E2761"/><text x="70.2" y="454" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#4E5960">M1</text><rect x="80.3" y="422" width="12.3" height="16" rx="2" fill="#1E2761"/><rect x="96.7" y="414" width="12.3" height="24" rx="2" fill="#1E2761"/><rect x="113.0" y="407" width="12.3" height="31" rx="2" fill="#1E2761"/><rect x="129.3" y="400" width="12.3" height="38" rx="2" fill="#1E2761"/><rect x="145.7" y="393" width="12.3" height="45" rx="2" fill="#1E2761"/><text x="151.8" y="454" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#4E5960">M6</text><rect x="162.0" y="386" width="12.3" height="52" rx="2" fill="#1E2761"/><rect x="178.3" y="380" width="12.3" height="58" rx="2" fill="#1E2761"/><rect x="194.7" y="374" width="12.3" height="64" rx="2" fill="#1E2761"/><rect x="211.0" y="368" width="12.3" height="70" rx="2" fill="#1E2761"/><rect x="227.3" y="363" width="12.3" height="75" rx="2" fill="#1E2761"/><rect x="243.7" y="357" width="12.3" height="81" rx="2" fill="#1E2761"/><text x="249.8" y="454" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#4E5960">M12</text><rect x="260.0" y="321" width="12.3" height="117" rx="2" fill="#0F6E56"/><text x="266.2" y="454" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#4E5960">M13</text><rect x="276.3" y="314" width="12.3" height="124" rx="2" fill="#0F6E56"/><rect x="292.7" y="308" width="12.3" height="130" rx="2" fill="#0F6E56"/><rect x="309.0" y="302" width="12.3" height="136" rx="2" fill="#0F6E56"/><rect x="325.3" y="296" width="12.3" height="142" rx="2" fill="#0F6E56"/><rect x="341.7" y="290" width="12.3" height="148" rx="2" fill="#0F6E56"/><text x="347.8" y="454" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#4E5960">M18</text><rect x="358.0" y="285" width="12.3" height="153" rx="2" fill="#0F6E56"/><rect x="374.3" y="279" width="12.3" height="159" rx="2" fill="#0F6E56"/><rect x="390.7" y="274" width="12.3" height="164" rx="2" fill="#0F6E56"/><rect x="407.0" y="270" width="12.3" height="168" rx="2" fill="#0F6E56"/><rect x="423.3" y="265" width="12.3" height="173" rx="2" fill="#0F6E56"/><rect x="439.7" y="260" width="12.3" height="178" rx="2" fill="#0F6E56"/><text x="445.8" y="454" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" fill="#4E5960">M24</text>
+  
+    <line x1="258.0" y1="260" x2="258.0" y2="438" stroke="#C27803" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <text x="262.0" y="272" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#C27803">Upsell M13+</text>
+    <text x="48" y="476" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#4E5960">M12 MRR: <tspan font-weight="700" fill="#141A1D">$1,936</tspan>   ·   M24 MRR: <tspan font-weight="700" fill="#0F6E56">$4,247</tspan>   ·   24m Cum. Cash: <tspan font-weight="700" fill="#141A1D">$72,028</tspan></text>
+  <rect x="488" y="202" width="444" height="292" rx="12" fill="#FFFFFF" stroke="#E1DDD3"/>
+  <text x="504" y="228" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#141A1D">LTV Sensitivity Matrix (Churn × ARPU)</text>
+  <text x="620" y="264" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#141A1D">$80/mo</text><text x="703" y="264" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#141A1D">$100/mo</text><text x="786" y="264" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#141A1D">$140/mo</text><text x="869" y="264" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#141A1D">$180/mo</text><text x="568" y="301" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#4E5960">2.0%</text>
+    <rect x="582" y="276" width="76" height="39" rx="6" fill="#B7E1D4"/>
+    <text x="620" y="300" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#141A1D">$4,030</text>
+    <rect x="665" y="276" width="76" height="39" rx="6" fill="#2D9A7E"/>
+    <text x="703" y="300" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">$5,030</text>
+    <rect x="748" y="276" width="76" height="39" rx="6" fill="#0F6E56"/>
+    <text x="786" y="300" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">$7,030</text>
+    <rect x="831" y="276" width="76" height="39" rx="6" fill="#0F6E56"/>
+    <text x="869" y="300" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">$9,030</text><text x="568" y="347" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#4E5960">4.0%</text>
+    <rect x="582" y="322" width="76" height="39" rx="6" fill="#EFECE5"/>
+    <text x="620" y="346" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#141A1D">$2,218</text>
+    <rect x="665" y="322" width="76" height="39" rx="6" fill="#EFECE5"/>
+    <text x="703" y="346" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#141A1D">$2,718</text>
+    <rect x="748" y="322" width="76" height="39" rx="6" fill="#B7E1D4"/>
+    <text x="786" y="346" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#141A1D">$3,718</text>
+    <rect x="831" y="322" width="76" height="39" rx="6" fill="#B7E1D4"/>
+    <text x="869" y="346" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#141A1D">$4,718</text><text x="568" y="393" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#4E5960">6.0%</text>
+    <rect x="582" y="368" width="76" height="39" rx="6" fill="#EFECE5"/>
+    <text x="620" y="392" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#141A1D">$1,613</text>
+    <rect x="665" y="368" width="76" height="39" rx="6" fill="#EFECE5"/>
+    <text x="703" y="392" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#141A1D">$1,947</text>
+    <rect x="748" y="368" width="76" height="39" rx="6" fill="#EFECE5"/>
+    <text x="786" y="392" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#141A1D">$2,613</text>
+    <rect x="831" y="368" width="76" height="39" rx="6" fill="#B7E1D4"/>
+    <text x="869" y="392" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#141A1D">$3,280</text><text x="568" y="439" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#4E5960">8.0%</text>
+    <rect x="582" y="414" width="76" height="39" rx="6" fill="#EFECE5"/>
+    <text x="620" y="438" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#141A1D">$1,311</text>
+    <rect x="665" y="414" width="76" height="39" rx="6" fill="#EFECE5"/>
+    <text x="703" y="438" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#141A1D">$1,561</text>
+    <rect x="748" y="414" width="76" height="39" rx="6" fill="#EFECE5"/>
+    <text x="786" y="438" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#141A1D">$2,061</text>
+    <rect x="831" y="414" width="76" height="39" rx="6" fill="#EFECE5"/>
+    <text x="869" y="438" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#141A1D">$2,561</text>
+  <text x="504" y="476" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5960">Exact churn-implied LTV (capped at 60 months) + net setup margin ($405).</text>
+
+  <text x="28" y="520" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5960">Bryan Mendoza (MAKER117) · Synthetic / Sanitized Portfolio Data · Reproducible with Python &amp; Node.js</text>
+  <text x="932" y="520" text-anchor="end" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5960">botify-ecuador.cloud.run</text>
+</svg>
